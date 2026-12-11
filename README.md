@@ -8,3 +8,6 @@ Version 1.2: Navigation, Live-Spielstand und Tipps auf allen Spielseiten, Figure
 
 ## Version 1.3
 Anzeige in CHF statt Punkten; Einsatz CHF 5.00. Berechnung unverändert in ganzzahligen Rappen, Rest-Rappen werden deterministisch verteilt. Keine integrierten Zahlungen. Vor einem neuen Filmabend alle Geräte aktualisieren.
+
+## Version 1.4 – Firebase Testversion
+Firebase Auth anonym und Realtime Database. Regeln aus firebase-rules.json in Firebase veröffentlichen, nicht öffentlich öffnen. GitHub Pages bleibt. Spieler können bei offline befindlichem Host tippen, Host-Aktionen benötigen dessen Internet. Keine Offline-Wetten. Host löscht den Filmabend nach gemeinsamer Sichtung der Endabrechnung manuell; abgebrochene Filmabende bleiben bis zur manuellen Löschung gespeichert. Anonyme Auth-Konten bleiben separat bestehen. Sechsstelliger Code ist kein starker Geheimschutz; wer ihn kennt oder errät, kann beitreten. Host ist vertrauenswürdig vorausgesetzt. Keine Live- oder Regel-Emulator-Tests durchgeführt. Vor produktiver Nutzung mit Testspiel ohne Geld prüfen. Alte 1.3-Sitzungen werden nicht migriert.
