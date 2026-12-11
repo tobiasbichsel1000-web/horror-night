@@ -3,3 +3,8 @@ Statische PWA, kein Firebase. Über HTTPS hosten (z.B. GitHub Pages). PeerJS-CDN
 
 ## Version 1.1
 Sechsstellige Codes (PeerJS-ID; Kollision kann Erstellung verhindern), QR-Einladungslink über externe QRCode-Bibliothek, Wiederverbindungsversuche mit Timeout, Endabrechnung in Punkten. QR kann mit der normalen Smartphone-Kamera geöffnet werden; kein integrierter Scanner. Externe Bibliothek und PeerJS nicht im Browser getestet. GitHub Pages: Inhalt dieses Ordners in ein Repository hochladen, Settings > Pages > Deploy from a branch, Hauptbranch und Root auswählen. Kein Hosting eingerichtet. JavaScript-Syntax und zwei Abrechnungsfälle lokal geprüft.
+
+Version 1.2: Navigation, Live-Spielstand und Tipps auf allen Spielseiten, Figurenverwaltung, Rundendetails. Smartphone- und Netzwerktests ausstehend.
+
+## Version 1.3
+Anzeige in CHF statt Punkten; Einsatz CHF 5.00. Berechnung unverändert in ganzzahligen Rappen, Rest-Rappen werden deterministisch verteilt. Keine integrierten Zahlungen. Vor einem neuen Filmabend alle Geräte aktualisieren.
